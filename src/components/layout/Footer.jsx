@@ -36,8 +36,10 @@ function YoutubeIcon() {
 const LINKS = [
   { label: 'Início', href: '#inicio' },
   { label: 'A plataforma', href: '#plataforma' },
-  { label: 'Para municípios', href: '#municipios' },
+  { label: 'Lojas', href: '#lojas' },
   { label: 'Funcionalidades', href: '#funcionalidades' },
+  { label: 'Para municípios', href: '#municipios' },
+  { label: 'Planos', href: '#planos' },
   { label: 'Contato', href: '#contato' },
 ];
 
