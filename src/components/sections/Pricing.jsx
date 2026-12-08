@@ -3,6 +3,7 @@ import {
   CheckCircle2,
   Sparkles,
   ArrowRight,
+  MessageCircle,
 } from 'lucide-react';
 import SectionTitle from '../ui/SectionTitle';
 import SectionDivider from '../ui/SectionDivider';
@@ -11,11 +12,21 @@ const PLANS = [
   {
     name: 'Licença 6 Meses',
     subtitle: 'Ideal para projetos sazonais e eventos',
-    setup: 'R$ 5.000',
-    monthly: 'R$ 3.800',
-    total: 'R$ 27.800',
-    totalLabel: 'no período de 6 meses',
-    featured: false,
+    features: [
+      'Implantação e configuração completa',
+      'Carga inicial de 10 locais cadastrados',
+      'Treinamento da equipe incluso',
+      'Painel administrativo de gestão',
+      'App personalizado para o município',
+      'Suporte durante toda a vigência',
+    ],
+    whatsapp:
+      'https://wa.me/5551980487802?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20planos%20do%20SmartTurismo%20para%20meu%20munic%C3%ADpio.',
+  },
+  {
+    name: 'Licença 1 Ano',
+    subtitle: 'Para destinos com turismo contínuo',
+    featured: true,
     features: [
       'Implantação e configuração completa',
       'Carga inicial de 20 locais cadastrados',
@@ -23,29 +34,10 @@ const PLANS = [
       'Painel administrativo de gestão',
       'App personalizado para o município',
       'Suporte durante toda a vigência',
+      'Condições especiais para municípios',
     ],
     whatsapp:
-      'https://wa.me/5551980487802?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Licen%C3%A7a%20de%206%20meses%20do%20SmartTurismo%20para%20meu%20munic%C3%ADpio.',
-  },
-  {
-    name: 'Licença 1 Ano',
-    subtitle: 'Para destinos com turismo contínuo',
-    setup: 'R$ 5.000',
-    monthly: 'R$ 3.500',
-    total: 'R$ 47.000',
-    totalLabel: 'no período de 12 meses',
-    featured: true,
-    features: [
-      'Implantação e configuração completa',
-      'Carga inicial de 30 locais cadastrados',
-      'Treinamento da equipe incluso',
-      'Painel administrativo de gestão',
-      'App personalizado para o município',
-      'Suporte durante toda a vigência',
-      'Economia de R$ 300 por mês na mensalidade',
-    ],
-    whatsapp:
-      'https://wa.me/5551980487802?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Licen%C3%A7a%20de%201%20ano%20do%20SmartTurismo%20para%20meu%20munic%C3%ADpio.',
+      'https://wa.me/5551980487802?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20planos%20do%20SmartTurismo%20para%20meu%20munic%C3%ADpio.',
   },
 ];
 
@@ -114,31 +106,18 @@ export default function Pricing() {
               </h3>
               <p className="mt-1 text-sm text-text-muted">{plan.subtitle}</p>
 
-              {/* Preços */}
-              <div className="mt-7">
-                <div className="flex items-end gap-2">
-                  <span className="text-4xl font-black tracking-tight text-navy md:text-5xl">
-                    {plan.monthly}
-                  </span>
-                  <span className="pb-1.5 text-sm font-medium text-text-muted">
-                    /mês
-                  </span>
-                </div>
-
-                <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
-                  <span className="text-text-muted">
-                    +{' '}
-                    <strong className="font-bold text-navy">
-                      {plan.setup}
-                    </strong>{' '}
-                    de implantação
-                  </span>
-                  <span className="h-1 w-1 rounded-full bg-slate-300" />
-                  <span className="text-text-muted">
-                    Total: <strong className="font-bold text-navy">{plan.total}</strong>{' '}
-                    <span className="text-xs">({plan.totalLabel})</span>
-                  </span>
-                </div>
+              {/* Bloco "Sob consulta" */}
+              <div className="mt-7 rounded-2xl border-2 border-dashed border-emerald-brand/30 bg-emerald-brand/5 px-6 py-5">
+                <p className="text-xs font-semibold uppercase tracking-wider text-emerald-dark">
+                  Valores
+                </p>
+                <p className="mt-1 text-lg font-bold text-navy">
+                  Sob consulta
+                </p>
+                <p className="mt-2 text-xs text-text-muted">
+                  Entre em contato para receber uma proposta personalizada
+                  para o seu município.
+                </p>
               </div>
 
               {/* Features */}
@@ -169,7 +148,8 @@ export default function Pricing() {
                     : 'border-2 border-navy/15 text-navy hover:border-emerald-brand/50 hover:bg-emerald-brand/5 hover:text-emerald-dark'
                 }`}
               >
-                Solicitar {plan.name}
+                <MessageCircle size={18} />
+                Conhecer os planos
                 <ArrowRight size={16} />
               </a>
             </article>
@@ -178,10 +158,9 @@ export default function Pricing() {
 
         {/* Nota de rodapé */}
         <p className="mx-auto mt-10 max-w-2xl text-center text-xs leading-relaxed text-slate-500">
-          Valores destinados a municípios. A implantação inclui configuração
-          do app, carga inicial de locais, treinamento da equipe e ativação
-          do painel administrativo. Renovação e ampliação de carga mediante
-          consulta.
+          Os valores são definidos conforme o porte do município, a carga
+          inicial de locais e as necessidades específicas de cada projeto.
+          Entre em contato para receber uma proposta personalizada.
         </p>
       </div>
 
