@@ -117,16 +117,17 @@ export default function CtaMunicipios() {
           </div>
 
           {/* Botão */}
-          <div className="mt-10">
-            <Button
-              variant="primary"
-              icon={Building2}
-              href="#contato"
-              className="px-8 py-4 text-base shadow-[0_12px_35px_rgba(16,185,129,0.25)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_45px_rgba(16,185,129,0.35)]"
-            >
-              Solicitar uma apresentação
-            </Button>
-          </div>
+<div className="mt-10">
+  <a
+    href="https://wa.me/5551980487802?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20uma%20apresenta%C3%A7%C3%A3o%20do%20SmartTurismo%20para%20o%20meu%20munic%C3%ADpio."
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center gap-2 rounded-full bg-emerald-brand px-8 py-4 text-base font-semibold text-white shadow-[0_12px_35px_rgba(16,185,129,0.25)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_45px_rgba(16,185,129,0.35)] hover:bg-emerald-dark"
+  >
+    <Building2 size={18} strokeWidth={2.5} />
+    Solicitar uma apresentação
+  </a>
+</div>
 
           <p className="mt-5 flex items-center gap-2 text-xs text-slate-400">
             Conheça uma nova maneira de desenvolver o turismo do seu município.
