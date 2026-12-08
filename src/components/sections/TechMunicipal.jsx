@@ -71,7 +71,7 @@ export default function TechMunicipal() {
             </span>
           </div>
 
-          <SectionTitle align="left">
+          <SectionTitle align="left" color="text-white">
             Tecnologia que impulsiona o <highlight>turismo municipal</highlight>
           </SectionTitle>
 
